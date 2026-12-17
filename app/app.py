@@ -4,7 +4,7 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 VERSION = os.getenv("APP_VERSION", "dev")
-GREETING = os.getenv("GREETING", "hello")
+GREETING = os.getenv("GREETING", "hello v1.1")
 
 
 @app.get("/")
